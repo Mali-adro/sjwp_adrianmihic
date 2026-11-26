@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .red {
+        background-color: red;
+        width: 1000px;
+        height: 600px;
+        position: relative;
+      }
+      .white {
+        background-color: white;
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        position: absolute;
+        top: 150px;
+        left: 250px;
+      }
+      .crvena {
+        background-color: red;
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+        position: absolute;
+        top: 175px;
+        left: 315px;
+      }
+      .zvijezda {
+        width: 150px;
+        height: 150px;
+        background-color: white;
+        clip-path: polygon(
+          50% 0%,
+          61% 35%,
+          98% 35%,
+          68% 57%,
+          79% 91%,
+          50% 70%,
+          21% 91%,
+          32% 57%,
+          2% 35%,
+          39% 35%
+        );
+        transform: rotate(-20deg);
+        position: absolute;
+        top: 225px;
+        left: 500px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="red">
+      <div class="white"></div>
+      <div class="crvena"></div>
+      <div class="zvijezda"></div>
+    </div>
+  </body>
+</html>
